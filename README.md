@@ -25,10 +25,10 @@ npm run dev
 - Issuing an application in admin creates a new certificate.
 
 ## Screenshots
-![Home](screenshots/Home.png)
-![Request](screenshots/Request.png)
-![Track](screenshots/Track.png)
-![Verify](screenshots/Verify.png)
-![Admin Login](screenshots/Admin-Login.png)
-![Applications](screenshots/Applications.png)
-![Certificates](screenshots/Certificates.png)
+![Home](screenshots/home.png)
+![Request](screenshots/request.png)
+![Track](screenshots/track.png)
+![Verify](screenshots/verify.png)
+![Admin Login](screenshots/admin-login.png)
+![Applications](screenshots/applications.png)
+![Certificates](screenshots/certificates.png)
